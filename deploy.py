@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+##############!/usr/bin/env python3
 """"Run a build/job command, then package the project into a deployment ZIP.""""
 
 from __future__ import annotations
